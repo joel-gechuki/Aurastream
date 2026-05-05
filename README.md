@@ -1,0 +1,1 @@
+Ecostream AI is a powerful AI-driven platform for sustainable logistics and environmental intelligence. It delivers real-time optimization, predictive annalytics, and intelligent automation to help organizations reduce carbon emissions, enhance operational efficiency, and strengthen sustainable supply chain performance.
